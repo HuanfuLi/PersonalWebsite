@@ -1041,7 +1041,8 @@ const skillCategories = [
             'TensorFlow',
             'PyTorch',
             'Scikit-learn',
-            'LLM (ChatGPT, DeepSeek)',
+            'On-Device LLM',
+            'Gemini Live',
             'LSTM',
             'Transformer',
             'Optuna'
@@ -1053,6 +1054,7 @@ const skillCategories = [
             'Java',
             'C',
             'C++',
+            'C#',
             'SpringBoot',
             'SQL',
             'MySQL',
@@ -1075,7 +1077,7 @@ const skillCategories = [
         titleKey: 'toolsPlatforms',
         skills: [
             'Git',
-            'GitHub',
+            'Unity',
             'Linux',
             'vSphere',
             'Jupyter Notebook',

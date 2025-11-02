@@ -160,7 +160,8 @@ const translations = {
     'proj3_1': '为数据库接口实现了策略设计模式',
     'proj3_2': '设计了双向双工服务器管理并发连接',
     'proj3_3': '使用 FileStream 直接操作源文件',
-    
+
+  
     // Skills
     'techStack': '技术栈',
     'aiMachineLearning': 'AI & 机器学习',

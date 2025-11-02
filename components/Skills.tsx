@@ -8,11 +8,11 @@ import { useLanguage } from '@/context/LanguageContext'
 const skillCategories = [
   {
     titleKey: 'aiMachineLearning',
-    skills: ['Python', 'TensorFlow', 'PyTorch', 'Scikit-learn', 'LLM (ChatGPT, DeepSeek)', 'LSTM', 'Transformer', 'Optuna']
+    skills: ['Python', 'TensorFlow', 'PyTorch', 'Scikit-learn', 'On-Device LLM', 'Gemini Live','LSTM', 'Transformer', 'Optuna']
   },
   {
     titleKey: 'backendDatabase',
-    skills: ['Java', 'C', 'C++', 'SpringBoot', 'SQL', 'MySQL', 'Docker', 'REST API']
+    skills: ['Java', 'C', 'C++', 'C#','SpringBoot', 'SQL', 'MySQL', 'Docker', 'REST API']
   },
   {
     titleKey: 'frontendOthers',
@@ -20,7 +20,7 @@ const skillCategories = [
   },
   {
     titleKey: 'toolsPlatforms',
-    skills: ['Git', 'GitHub', 'Linux', 'vSphere', 'Jupyter Notebook', 'Tableau', 'Kanban']
+    skills: ['Git', 'Unity', 'Linux', 'vSphere', 'Jupyter Notebook', 'Tableau', 'Kanban']
   }
 ]
 
