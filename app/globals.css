@@ -1,0 +1,108 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #1A202C;
+  color: #E2E8F0;
+  overflow-x: hidden;
+}
+
+/* Aurora Background Effect */
+.aurora-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.aurora-blob {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(60px);
+  animation-play-state: running;
+}
+
+.aurora-blob-1 {
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(circle, rgba(0, 191, 255, 0.15) 0%, rgba(0, 191, 255, 0.05) 50%, transparent 100%);
+  top: -200px;
+  left: -200px;
+  animation: aurora-drift-1 18s ease-in-out infinite;
+}
+
+.aurora-blob-2 {
+  width: 800px;
+  height: 800px;
+  background: radial-gradient(circle, rgba(0, 255, 255, 0.12) 0%, rgba(0, 255, 255, 0.04) 50%, transparent 100%);
+  top: 20%;
+  right: -300px;
+  animation: aurora-drift-2 22s ease-in-out infinite reverse;
+}
+
+.aurora-blob-3 {
+  width: 700px;
+  height: 700px;
+  background: radial-gradient(circle, rgba(138, 43, 226, 0.1) 0%, rgba(138, 43, 226, 0.03) 50%, transparent 100%);
+  bottom: -250px;
+  left: 30%;
+  animation: aurora-drift-3 20s ease-in-out infinite;
+}
+
+@keyframes aurora-drift-1 {
+  0%, 100% {
+    transform: translate(0px, 0px) rotate(0deg) scale(1);
+  }
+  25% {
+    transform: translate(150px, 100px) rotate(90deg) scale(1.1);
+  }
+  50% {
+    transform: translate(300px, 50px) rotate(180deg) scale(0.9);
+  }
+  75% {
+    transform: translate(100px, -80px) rotate(270deg) scale(1.05);
+  }
+}
+
+@keyframes aurora-drift-2 {
+  0%, 100% {
+    transform: translate(0px, 0px) rotate(0deg) scale(1);
+  }
+  33% {
+    transform: translate(-200px, 150px) rotate(120deg) scale(1.15);
+  }
+  66% {
+    transform: translate(-100px, -100px) rotate(240deg) scale(0.85);
+  }
+}
+
+@keyframes aurora-drift-3 {
+  0%, 100% {
+    transform: translate(0px, 0px) rotate(0deg) scale(1);
+  }
+  30% {
+    transform: translate(-150px, -100px) rotate(108deg) scale(1.08);
+  }
+  60% {
+    transform: translate(200px, -150px) rotate(216deg) scale(0.92);
+  }
+  90% {
+    transform: translate(-80px, 50px) rotate(324deg) scale(1.03);
+  }
+}
+
+/* Reduce motion for users who prefer it */
+@media (prefers-reduced-motion: reduce) {
+  .aurora-blob {
+    animation-duration: 60s;
+  }
+}

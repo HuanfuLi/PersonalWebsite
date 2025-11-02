@@ -1,0 +1,134 @@
+%PDF-1.4
+1 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Kids [3 0 R]
+/Count 1
+>>
+endobj
+3 0 obj
+<<
+/Type /Page
+/Parent 2 0 R
+/MediaBox [0 0 612 792]
+/Contents 4 0 R
+/Resources 5 0 R
+>>
+endobj
+4 0 obj
+<<
+/Length 856
+>>
+stream
+BT
+/F1 16 Tf
+50 750 Td
+(Huanfu Li) Tj
+0 -25 Td
+/F1 12 Tf
+(AI/Machine Learning Engineer) Tj
+0 -20 Td
+((425) 318-2683 | huanfuli4408@gmail.com) Tj
+0 -20 Td
+(linkedin.com/in/huanfu-li | huanfuli.github.io) Tj
+
+0 -40 Td
+/F1 14 Tf
+(EDUCATION) Tj
+0 -20 Td
+/F1 12 Tf
+(Purdue University, West Lafayette, U.S.) Tj
+0 -15 Td
+(B.S. in Computer and Information Technology) Tj
+0 -15 Td
+(Minor in Political Science | GPA: 3.81/4.00) Tj
+0 -15 Td
+(08/2022 - 05/2026) Tj
+
+0 -30 Td
+/F1 14 Tf
+(EXPERIENCE) Tj
+0 -20 Td
+/F1 12 Tf
+(Backend Developer & ML Engineer Intern) Tj
+0 -15 Td
+(Chinasoft International Limited, Shenzhen, China) Tj
+0 -15 Td
+(05/2025 - 08/2025) Tj
+0 -15 Td
+(• Delivered time series forecasting model achieving 30% ROI) Tj
+0 -15 Td
+(• Reduced model loss by 90% using hyperparameter optimization) Tj
+
+0 -25 Td
+(Undergraduate Data Science Researcher) Tj
+0 -15 Td
+(The Datamine Project - Purdue University) Tj
+0 -15 Td
+(08/2024 - 12/2024) Tj
+0 -15 Td
+(• Built manager coaching tool using ChatGPT 3.5 Turbo LLM) Tj
+0 -15 Td
+(• Processed video content for sentiment analysis) Tj
+
+0 -30 Td
+/F1 14 Tf
+(PROJECTS) Tj
+0 -20 Td
+/F1 12 Tf
+(AI Code Debug Assistant - Reduced MTTR by 28%) Tj
+0 -15 Td
+(Stock Price Prediction Model - 30% investment returns) Tj
+0 -15 Td
+(Manager Coaching Tool - Employee engagement analysis) Tj
+
+0 -30 Td
+/F1 14 Tf
+(SKILLS) Tj
+0 -20 Td
+/F1 12 Tf
+(Languages: Python, Java, C++, JavaScript, SQL) Tj
+0 -15 Td
+(ML/AI: TensorFlow, PyTorch, LLM, LSTM, Transformer) Tj
+0 -15 Td
+(Backend: SpringBoot, MySQL, Docker, REST API) Tj
+0 -15 Td
+(Frontend: React, Next.js, Tailwind CSS) Tj
+ET
+endstream
+endobj
+5 0 obj
+<<
+/Font << /F1 6 0 R >>
+>>
+endobj
+6 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/BaseFont /Helvetica
+>>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000225 00000 n 
+0000001133 00000 n 
+0000001170 00000 n 
+trailer
+<<
+/Size 7
+/Root 1 0 R
+>>
+startxref
+1267
+%%EOF

@@ -1,0 +1,134 @@
+%PDF-1.4
+1 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Kids [3 0 R]
+/Count 1
+>>
+endobj
+3 0 obj
+<<
+/Type /Page
+/Parent 2 0 R
+/MediaBox [0 0 612 792]
+/Contents 4 0 R
+/Resources 5 0 R
+>>
+endobj
+4 0 obj
+<<
+/Length 756
+>>
+stream
+BT
+/F1 16 Tf
+50 750 Td
+(李焕福 Huanfu Li) Tj
+0 -25 Td
+/F1 12 Tf
+(AI/机器学习工程师) Tj
+0 -20 Td
+((425) 318-2683 | huanfuli4408@gmail.com) Tj
+0 -20 Td
+(linkedin.com/in/huanfu-li | huanfuli.github.io) Tj
+
+0 -40 Td
+/F1 14 Tf
+(教育背景 EDUCATION) Tj
+0 -20 Td
+/F1 12 Tf
+(普渡大学 Purdue University, 美国西拉法叶) Tj
+0 -15 Td
+(计算机与信息技术学士 B.S. in CIT) Tj
+0 -15 Td
+(政治科学辅修 | GPA: 3.81/4.00) Tj
+0 -15 Td
+(08/2022 - 05/2026) Tj
+
+0 -30 Td
+/F1 14 Tf
+(实习经历 EXPERIENCE) Tj
+0 -20 Td
+/F1 12 Tf
+(后端开发与机器学习工程师实习生) Tj
+0 -15 Td
+(中软国际，深圳，中国) Tj
+0 -15 Td
+(05/2025 - 08/2025) Tj
+0 -15 Td
+(• 交付时间序列预测模型，实现30%投资回报) Tj
+0 -15 Td
+(• 通过超参数优化将模型损失降低90%) Tj
+
+0 -25 Td
+(本科生数据科学研究员) Tj
+0 -15 Td
+(普渡大学 Datamine 项目) Tj
+0 -15 Td
+(08/2024 - 12/2024) Tj
+0 -15 Td
+(• 基于ChatGPT构建经理辅导工具) Tj
+0 -15 Td
+(• 处理视频内容进行情感分析) Tj
+
+0 -30 Td
+/F1 14 Tf
+(项目经历 PROJECTS) Tj
+0 -20 Td
+/F1 12 Tf
+(AI代码调试助手 - MTTR降低28%) Tj
+0 -15 Td
+(股价预测模型 - 30%投资回报) Tj
+0 -15 Td
+(经理辅导工具 - 员工敬业度分析) Tj
+
+0 -30 Td
+/F1 14 Tf
+(技能 SKILLS) Tj
+0 -20 Td
+/F1 12 Tf
+(编程语言: Python, Java, C++, JavaScript, SQL) Tj
+0 -15 Td
+(机器学习: TensorFlow, PyTorch, LLM, LSTM) Tj
+0 -15 Td
+(后端: SpringBoot, MySQL, Docker, REST API) Tj
+0 -15 Td
+(前端: React, Next.js, Tailwind CSS) Tj
+ET
+endstream
+endobj
+5 0 obj
+<<
+/Font << /F1 6 0 R >>
+>>
+endobj
+6 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/BaseFont /Helvetica
+>>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000225 00000 n 
+0000001033 00000 n 
+0000001070 00000 n 
+trailer
+<<
+/Size 7
+/Root 1 0 R
+>>
+startxref
+1167
+%%EOF
