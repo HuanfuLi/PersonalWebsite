@@ -844,7 +844,7 @@ const projects = [
             'proj1_2',
             'proj1_3'
         ],
-        github: 'https://github.com/huanfuli',
+        // github: 'https://github.com/huanfuli',
         live: null
     },
     {
@@ -852,17 +852,16 @@ const projects = [
         descriptionKey: 'stockDesc',
         tech: [
             'Python',
-            'LSTM',
+            'Transformer',
             'PyTorch',
-            'Optuna',
-            'finBERT'
+            'Optuna'
         ],
         highlightKeys: [
             'proj2_1',
             'proj2_2',
             'proj2_3'
         ],
-        github: 'https://github.com/huanfuli',
+        github: 'https://github.com/HuanfuLi/TransformerBitcoinPrediction',
         live: null
     },
     {
@@ -877,10 +876,11 @@ const projects = [
         highlightKeys: [
             'proj3_1',
             'proj3_2',
-            'proj3_3'
+            'proj3_3',
+            'proj3_4'
         ],
-        github: 'https://github.com/huanfuli',
-        live: null
+        github: 'https://github.com/HuanfuLi/AICodeDebugAssistant',
+        live: 'https://drive.google.com/file/d/1uU3Su2DSkXuzQOyj_L147tQO30gEet8-/view?usp=sharing'
     }
 ];
 function Projects() {

@@ -68,10 +68,11 @@ const translations = {
         'proj1_3': 'Gemini Live API for natural conversation capabilities',
         'proj2_1': 'Reduced model average loss by 90%',
         'proj2_2': 'Integrated early stopping to prevent overfitting',
-        'proj2_3': 'Used finBERT for sentiment analysis',
+        'proj2_3': 'Introduced feature engineering to enhance model performance',
         'proj3_1': 'Implemented strategy design pattern for database interfaces',
         'proj3_2': 'Designed bidirectional duplex server for concurrent connections',
         'proj3_3': 'Used FileStream for direct source file manipulation',
+        'proj3_4': 'Deployed MySQL database for data management and user Auth',
         // Skills
         'techStack': 'Tech Stack',
         'aiMachineLearning': 'AI & Machine Learning',
@@ -191,7 +192,7 @@ function LanguageProvider({ children }) {
         children: children
     }, void 0, false, {
         fileName: "[project]/context/LanguageContext.tsx",
-        lineNumber: 203,
+        lineNumber: 204,
         columnNumber: 5
     }, this);
 }

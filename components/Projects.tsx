@@ -12,24 +12,24 @@ const projects = [
     descriptionKey: 'projectIrisDesc',
     tech: ['C#', 'Unity', 'Java', 'Android', 'Gemini Live API', 'Meta Quest 3'],
     highlightKeys: ['proj1_1', 'proj1_2', 'proj1_3'],
-    github: 'https://github.com/huanfuli',
+    // github: 'https://github.com/huanfuli',
     live: null
   },
   {
     titleKey: 'stockPrediction',
     descriptionKey: 'stockDesc',
-    tech: ['Python', 'LSTM', 'PyTorch', 'Optuna', 'finBERT'],
+    tech: ['Python', 'Transformer', 'PyTorch', 'Optuna'],
     highlightKeys: ['proj2_1', 'proj2_2', 'proj2_3'],
-    github: 'https://github.com/huanfuli',
+    github: 'https://github.com/HuanfuLi/TransformerBitcoinPrediction',
     live: null
   },
   {
     titleKey: 'aiDebugAssistant',
     descriptionKey: 'aiDebugDesc',
     tech: ['Java', 'DeepSeek R1', 'MySQL', 'LM Studio'],
-    highlightKeys: ['proj3_1', 'proj3_2', 'proj3_3'],
-    github: 'https://github.com/huanfuli',
-    live: null
+    highlightKeys: ['proj3_1', 'proj3_2', 'proj3_3', 'proj3_4'],
+    github: 'https://github.com/HuanfuLi/AICodeDebugAssistant',
+    live: 'https://drive.google.com/file/d/1uU3Su2DSkXuzQOyj_L147tQO30gEet8-/view?usp=sharing'
   }
 ]
 
