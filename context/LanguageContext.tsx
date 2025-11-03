@@ -157,10 +157,11 @@ const translations = {
     'proj1_3': 'Gemini Live API 提供自然对话能力',
     'proj2_1': '模型平均损失降低 90%',
     'proj2_2': '集成早期停止技术防止过拟合',
-    'proj2_3': '使用 finBERT 进行情感分析',
+    'proj2_3': '引入特征工程提升模型性能',
     'proj3_1': '为数据库接口实现了策略设计模式',
     'proj3_2': '设计了双向双工服务器管理并发连接',
     'proj3_3': '使用 FileStream 直接操作源文件',
+    'proj3_4': '部署 MySQL 数据库进行数据管理和用户认证',
 
   
     // Skills
