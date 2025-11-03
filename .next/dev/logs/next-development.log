@@ -71,3 +71,15 @@
 [00:21:42.182] Browser WARN    Image with src "/images/hobbies/3d_printing.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
 [00:21:42.182] Browser LOG     Hobby image 2 loaded successfully
 [00:21:42.182] Browser WARN    Image with src "/images/hobbies/racing_car.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[02:04:58.980] Server  LOG      ✓ Compiled in 171ms
+[02:06:39.546] Server  LOG      ✓ Compiled in 58ms
+[02:06:39.553] Server  WARN     ⚠ Fast Refresh had to perform a full reload when ./context/LanguageContext.tsx changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+[02:06:40.608] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[02:06:40.878] Browser LOG     Profile image loaded successfully
+[02:06:40.878] Browser WARN    Image with src "/images/profile.png" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[02:06:40.878] Browser LOG     Hobby image 0 loaded successfully
+[02:06:40.878] Browser WARN    Image with src "/images/hobbies/photography.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[02:06:40.878] Browser LOG     Hobby image 1 loaded successfully
+[02:06:40.878] Browser WARN    Image with src "/images/hobbies/3d_printing.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[02:06:40.878] Browser LOG     Hobby image 2 loaded successfully
+[02:06:40.878] Browser WARN    Image with src "/images/hobbies/racing_car.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes

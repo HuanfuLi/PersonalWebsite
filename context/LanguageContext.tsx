@@ -92,11 +92,11 @@ const translations = {
     // Hobbies
     'hobbies': 'Hobbies & Interests',
     'photography': 'Photography',
-    'photographyDesc': 'Capturing moments and exploring creative perspectives through digital and film photography.',
+    'photographyDesc': 'I enjoy documentary and landscape photography, as well as film photography. I aim to capture contemporary life through the lens, reflecting the spirit of our times.',
     '3dPrinting': '3D Printing',
-    '3dPrintingDesc': 'Designing and prototyping innovative solutions using additive manufacturing technology.',
+    '3dPrintingDesc': 'Designing and fabricating prototypes using 3D modeling and additive manufacturing techniques. The ground effect vehicle model in the picture is designed and printed by me, aiming to explore efficient low-altitude flight technology.',
     'racingCars': 'Racing Cars',
-    'racingCarsDesc': 'Passionate about automotive engineering and the thrill of competitive motorsports.',
+    'racingCarsDesc': 'Passionate about automotive engineering and competitive racing, constantly seeking to improve driving skills and vehicle performance.',
   },
   zh: {
     // Sidebar
@@ -180,11 +180,11 @@ const translations = {
     // Hobbies
     'hobbies': '兴趣爱好',
     'photography': '摄影',
-    'photographyDesc': '通过数字和胶片摄影捕捉瞬间，探索创意视角。',
+    'photographyDesc': '我爱好人文纪实摄影与风光摄影，并且爱好胶卷创作。我希望通过镜头记录当代的生活，反应我们时代的精神面貌。',
     '3dPrinting': '3D打印',
-    '3dPrintingDesc': '使用增材制造技术设计和制作创新解决方案的原型。',
+    '3dPrintingDesc': '我喜欢通过3D建模和增材制造技术设计和制作创新解决方案的原型。图中的地效飞行器模型是我设计并打印的，旨在探索高效的低空飞行技术。',
     'racingCars': '赛车',
-    'racingCarsDesc': '对汽车工程和竞技赛车运动的激情与热爱。',
+    'racingCarsDesc': '我对汽车工程和竞技赛车运动充满激情与热爱。我研究汽车的机械构造与原理，亲自动手改装车辆，并且驾驶赛车取得金卡纳比赛的优异成绩。',
   }
 }
 

@@ -845,7 +845,7 @@ const projects = [
             'proj1_3'
         ],
         // github: 'https://github.com/huanfuli',
-        live: null
+        live: 'https://drive.google.com/file/d/1DLX6Fd-F62QS6Kstba6h9faJA7-8fO5Q/view?usp=sharing'
     },
     {
         titleKey: 'stockPrediction',
