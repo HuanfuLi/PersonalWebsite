@@ -23,6 +23,7 @@ const translations = {
         'experience': 'Experience',
         'projects': 'Projects',
         'skills': 'Skills',
+        'techVision': 'Technical Vision',
         'downloadResume': 'Download PDF Resume',
         // Hero
         'heroGreeting': 'Hello, I am Huanfu Li',
@@ -92,7 +93,15 @@ const translations = {
         '3dPrinting': '3D Printing',
         '3dPrintingDesc': 'Designing and fabricating prototypes using 3D modeling and additive manufacturing techniques. The ground effect vehicle model in the picture is designed and printed by me, aiming to explore efficient low-altitude flight technology.',
         'racingCars': 'Racing Cars',
-        'racingCarsDesc': 'Passionate about automotive engineering and competitive racing, constantly seeking to improve driving skills and vehicle performance.'
+        'racingCarsDesc': 'Passionate about automotive engineering and competitive racing, constantly seeking to improve driving skills and vehicle performance.',
+        // Technical Vision
+        'techVisionTitle': 'My Technical Vision',
+        'techVisionP1': 'I believe software is the architecture of the 21st century. Our future social systems—from public services to financial compliance—will be built on code. However, we currently build this critical infrastructure using \'manual workshop\' methods.',
+        'techVisionP2': 'This bottleneck doesn\'t just slow innovation; it makes building the transparent, fair, and efficient systems we need to replace outdated bureaucracies almost impossible. My goal as a Responsible Systems Architect is to build the next generation of AI Governance Systems.',
+        'techVisionP3': 'But this vision faces a critical barrier: Trustworthiness. How can we verify that a system managing millions of lines of code is fair, secure, and aligned with human rules?',
+        'techVisionP4': 'My mission is twofold: First, to develop the foundation: an \'AI for Code\' platform that acts as an \'AI Auditor.\' This isn\'t just about speed; it\'s about Trust-by-Design. By leveraging Formal Verification, this AI will automatically validate that code is secure, reliable, and compliant with ethical rules before it\'s deployed.',
+        'techVisionP5': 'Second, to apply this foundation to build Reliable & Human-Centered AI systems that can accurately translate human policies (like law or regulations) into auditable, executable logic.',
+        'techVisionP6': 'I am convinced that without a robust platform to prove their reliability, such complex systems should not be built at all—they would be too complex to manage and too opaque to trust.'
     },
     zh: {
         // Sidebar
@@ -102,6 +111,7 @@ const translations = {
         'experience': '经验',
         'projects': '项目',
         'skills': '技能',
+        'techVision': '技术愿景',
         'downloadResume': '下载简历',
         // Hero
         'heroGreeting': '你好，我是李焕夫',
@@ -171,7 +181,15 @@ const translations = {
         '3dPrinting': '3D打印',
         '3dPrintingDesc': '我喜欢通过3D建模和增材制造技术设计和制作创新解决方案的原型。图中的地效飞行器模型是我设计并打印的，旨在探索高效的低空飞行技术。',
         'racingCars': '赛车',
-        'racingCarsDesc': '我对汽车工程和竞技赛车运动充满激情与热爱。我研究汽车的机械构造与原理，亲自动手改装车辆，并且驾驶赛车取得金卡纳比赛的优异成绩。'
+        'racingCarsDesc': '我对汽车工程和竞技赛车运动充满激情与热爱。我研究汽车的机械构造与原理，亲自动手改装车辆，并且驾驶赛车取得金卡纳比赛的优异成绩。',
+        // Technical Vision
+        'techVisionTitle': '我的技术愿景',
+        'techVisionP1': '我坚信"软件是21世纪的建筑学"。我们未来的社会系统——从公共服务到金融合规——都将构建在代码之上。然而，我们目前仍在使用"手工作坊"式的方法来建造这些关键的基础设施。',
+        'techVisionP2': '这个瓶颈不仅拖慢了创新，更使得构建透明、公平、高效的系统来取代过时的官僚体系变得几乎不可能。作为一名"负责任的系统架构师"，我的目标是构建下一代的"AI治理系统"。',
+        'techVisionP3': '但这个愿景面临一个核心障碍："可信度"（Trustworthiness）。我们如何验证一个管理着数百万行代码的系统是公平、安全且符合人类规则的？',
+        'techVisionP4': '我的使命是双重的：首先，开发基石：一个充当"AI审计师"（AI Auditor）的"AI for Code"平台。这不仅是为了速度，更是为了"设计即可信"（Trust-by-Design）。通过利用形式化验证（Formal Verification），这个AI将在代码部署前自动验证其安全性、可靠性，并确保其符合伦理规范。',
+        'techVisionP5': '其次，应用这一基础来构建"可靠且以人为本的AI"（Reliable & Human-Centered AI）系统，使其能够准确地将人类政策（如法律法规）转译为可被审计的、可执行的逻辑。',
+        'techVisionP6': '我坚信，如果没有一个强大的平台来证明其可靠性，这种复杂的系统根本不应该被构建——因为它太复杂以至于无法管理，太不透明以至于无法信任。'
     }
 };
 const LanguageContext = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["createContext"])(undefined);
@@ -193,7 +211,7 @@ function LanguageProvider({ children }) {
         children: children
     }, void 0, false, {
         fileName: "[project]/context/LanguageContext.tsx",
-        lineNumber: 205,
+        lineNumber: 225,
         columnNumber: 5
     }, this);
 }

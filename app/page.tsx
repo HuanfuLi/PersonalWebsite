@@ -9,6 +9,7 @@ import Experience from '@/components/Experience'
 import Projects from '@/components/Projects'
 import Skills from '@/components/Skills'
 import Hobbies from '@/components/Hobbies'
+import TechVision from '@/components/TechVision'
 import MouseSpotlight from '@/components/MouseSpotlight'
 import LanguageToggle from '@/components/LanguageToggle'
 import AuroraBackground from '@/components/AuroraBackground'
@@ -44,6 +45,7 @@ export default function Home() {
             <Projects />
             <Skills />
             <Hobbies />
+            <TechVision />
           </div>
         </main>
       </div>

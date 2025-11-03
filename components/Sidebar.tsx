@@ -10,6 +10,7 @@ const navigation = [
   { key: 'projects', href: '#projects' },
   { key: 'skills', href: '#skills' },
   { key: 'hobbies', href: '#hobbies' },
+  { key: 'techVision', href: '#techvision' },
 ]
 
 const socialLinks = [
