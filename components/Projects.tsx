@@ -13,7 +13,7 @@ const projects = [
     tech: ['C#', 'Unity', 'Java', 'Android', 'Gemini Live API', 'Meta Quest 3'],
     highlightKeys: ['proj1_1', 'proj1_2', 'proj1_3'],
     // github: 'https://github.com/huanfuli',
-    live: 'https://drive.google.com/file/d/1DLX6Fd-F62QS6Kstba6h9faJA7-8fO5Q/view?usp=sharing'
+    live: 'https://drive.google.com/file/d/1zAY7bSF2Lcwo9AkYItAkRr9RLYd6cD9S/view?usp=sharing'
   },
   {
     titleKey: 'stockPrediction',

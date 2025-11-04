@@ -131,3 +131,23 @@
 [02:37:56.506] Server  LOG      ✓ Compiled in 90ms
 [02:38:04.620] Server  LOG      ✓ Compiled in 385ms
 [02:38:19.502] Server  LOG      ✓ Compiled in 101ms
+[14:56:29.084] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[14:56:29.339] Browser LOG     Profile image loaded successfully
+[14:56:29.341] Browser WARN    Image with src "/images/profile.png" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[14:56:29.995] Browser LOG     Hobby image 0 loaded successfully
+[14:56:29.995] Browser WARN    Image with src "/images/hobbies/photography.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[14:56:29.995] Browser LOG     Hobby image 1 loaded successfully
+[14:56:29.995] Browser WARN    Image with src "/images/hobbies/3d_printing.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[14:56:29.995] Browser LOG     Hobby image 2 loaded successfully
+[14:56:29.995] Browser WARN    Image with src "/images/hobbies/racing_car.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[14:58:18.117] Server  WARN     ⚠ Fast Refresh had to perform a full reload when ./context/LanguageContext.tsx changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+[14:58:18.137] Server  LOG      ✓ Compiled in 50ms
+[14:58:18.897] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[14:58:19.258] Browser LOG     Profile image loaded successfully
+[14:58:19.259] Browser WARN    Image with src "/images/profile.png" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[14:58:19.259] Browser LOG     Hobby image 0 loaded successfully
+[14:58:19.259] Browser WARN    Image with src "/images/hobbies/photography.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[14:58:19.259] Browser LOG     Hobby image 1 loaded successfully
+[14:58:19.259] Browser WARN    Image with src "/images/hobbies/3d_printing.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[14:58:19.259] Browser LOG     Hobby image 2 loaded successfully
+[14:58:19.259] Browser WARN    Image with src "/images/hobbies/racing_car.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes

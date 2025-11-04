@@ -58,8 +58,8 @@ const translations = {
     
     // Projects
     'featuredProjects': 'Featured Projects',
-    'projectIris': 'Project Iris - Always on XR AI Assistant',
-    'projectIrisDesc': 'Extended Reality application for Meta Quest 3 featuring an always-on AI assistant using Gemini Live API with Unity C# frontend and Java Android backend',
+    'projectIris': 'Project Iris - Always on XR AI Assistant (WIP)',
+    'projectIrisDesc': 'Extended Reality application for Meta Quest 3 featuring an always-on AI assistant using Gemini Live API with Unity C# frontend and Java Android backend. This project is a work in progress, please check the button for video demo.',
     'stockPrediction': 'Bitcoin Price Prediction Model',
     'stockDesc': 'Time series forecasting model based on Transformer architecture, integrating various financial technical indicators, open-sourced under MIT license to aid quantitative trading strategy development',
     'aiDebugAssistant': 'AI Code Debug Assistant',
