@@ -1,13 +1,23 @@
 import type { Metadata } from 'next'
-import { Inter } from 'next/font/google'
+import { IBM_Plex_Mono, IBM_Plex_Sans } from 'next/font/google'
 import './globals.css'
 import { LanguageProvider } from '@/context/LanguageContext'
 
-const inter = Inter({ subsets: ['latin'] })
+const plexMono = IBM_Plex_Mono({
+  subsets: ['latin'],
+  weight: ['400', '500', '600'],
+  variable: '--font-plex-mono',
+})
+
+const plexSans = IBM_Plex_Sans({
+  subsets: ['latin'],
+  weight: ['400', '500', '600'],
+  variable: '--font-plex-sans',
+})
 
 export const metadata: Metadata = {
-  title: 'Huanfu Li - AI/Machine Learning Engineer',
-  description: 'Personal portfolio of Huanfu Li, AI/ML Engineer and Backend Developer',
+  title: 'Huanfu Li - Local-First AI Systems Engineer',
+  description: 'Personal portfolio of Huanfu Li, local-first AI systems engineer building XR clients, AI companions, learning engines, and policy simulations',
   icons: {
     icon: [
       { url: '/images/icons/favicon-16x16.png', sizes: '16x16', type: 'image/png' },
@@ -31,8 +41,8 @@ export default function RootLayout({
   children: React.ReactNode
 }) {
   return (
-    <html lang="en">
-      <body className={inter.className}>
+    <html lang="en" className={`${plexMono.variable} ${plexSans.variable}`}>
+      <body className="font-sans">
         <LanguageProvider>
           {children}
         </LanguageProvider>
